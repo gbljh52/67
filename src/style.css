@@ -1,0 +1,11 @@
+.main{
+  display: grid;
+  grid-template-columns: repeat(4, 250px);
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.parking{
+  border: 1px solid black;
+}
